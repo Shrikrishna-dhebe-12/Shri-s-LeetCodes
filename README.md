@@ -143,3 +143,23 @@ My current focus is to build a strong foundation before moving towards more comp
 ⭐ Thanks for visiting my profile!
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
+<!---LeetCode Topics End-->
