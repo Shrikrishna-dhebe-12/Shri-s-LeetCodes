@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-26T19:04:13.733Z",
+  "updatedAt": "2026-11-29T08:58:52.529Z",
   "problems": [
     {
       "frontendId": "10",
@@ -24,6 +24,26 @@
           "path": "leet/0010-regular-expression-matching/0010-regular-expression-matching.py",
           "sha": "4ddf2cbdbff217a6256895346c89ec0f42ebf08b",
           "lastSyncedAt": "2026-11-26T18:58:23.620Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "44",
+      "title": "Wildcard Matching",
+      "slug": "wildcard-matching",
+      "problemName": "0044-wildcard-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/wildcard-matching/",
+      "folderPath": "leet/0044-wildcard-matching/",
+      "readmePath": "leet/0044-wildcard-matching/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0044-wildcard-matching.py",
+          "path": "leet/0044-wildcard-matching/0044-wildcard-matching.py",
+          "sha": "4835af92d981272dec935aabe0fc08dbeba5c9d1",
+          "lastSyncedAt": "2026-11-29T08:58:52.529Z"
         }
       ]
     },
