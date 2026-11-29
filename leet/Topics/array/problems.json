@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-26T19:04:13.733Z",
+  "updatedAt": "2026-11-29T09:06:52.079Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "leet/0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.py",
           "sha": "2a628cacdede1a6d67f47040b501a440b5080fba",
           "lastSyncedAt": "2026-11-26T19:01:47.919Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "leet/0042-trapping-rain-water/",
+      "readmePath": "leet/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0042-trapping-rain-water.py",
+          "path": "leet/0042-trapping-rain-water/0042-trapping-rain-water.py",
+          "sha": "a82a86d97607c637564cded049688686837bc011",
+          "lastSyncedAt": "2026-11-29T09:06:52.079Z"
         }
       ]
     },
