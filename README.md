@@ -162,4 +162,8 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0183-customers-who-never-order](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0183-customers-who-never-order/) | Easy |
 <!---LeetCode Topics End-->
