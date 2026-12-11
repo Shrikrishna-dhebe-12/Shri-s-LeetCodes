@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-29T09:30:31.279Z",
+  "updatedAt": "2026-12-11T11:09:32.841Z",
   "problems": [
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "leet/0027-remove-element/",
+      "readmePath": "leet/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0027-remove-element.py",
+          "path": "leet/0027-remove-element/0027-remove-element.py",
+          "sha": "de37bd8f9e2ef7731216b8dbb29a2c2a3d34a0ba",
+          "lastSyncedAt": "2026-12-11T11:09:32.841Z"
+        }
+      ]
+    },
     {
       "frontendId": "42",
       "title": "Trapping Rain Water",
