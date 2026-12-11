@@ -166,4 +166,12 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0183-customers-who-never-order](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0183-customers-who-never-order/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
 <!---LeetCode Topics End-->
