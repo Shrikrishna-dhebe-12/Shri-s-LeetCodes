@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 48 | 16 | 15 | 17 |
+| 50 | 17 | 16 | 17 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 1 |
 | 2026-12-07 | 3 |
 | 2026-12-09 | 2 |
-| 2026-12-11 | 1 |
+| 2026-12-11 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 12 | 25% |
-| Dynamic Programming | 9 | 19% |
-| String | 9 | 19% |
-| Array | 8 | 17% |
-| Math | 8 | 17% |
+| Database | 12 | 24% |
+| Array | 10 | 20% |
+| Dynamic Programming | 9 | 18% |
+| String | 9 | 18% |
+| Math | 8 | 16% |
 | Divide and Conquer | 5 | 10% |
 | Hash Table | 5 | 10% |
 | Breadth-First Search | 4 | 8% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
+| [Array](Topics/array/) | 10 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
@@ -82,5 +82,5 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 9 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
