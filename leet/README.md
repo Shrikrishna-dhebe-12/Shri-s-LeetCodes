@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 46 | 16 | 14 | 16 |
+| 48 | 16 | 15 | 17 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 24 |
+| 1 days | 2 days | 25 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-27 | 3 |
 | 2026-08-31 | 3 |
 | 2026-09-01 | 1 |
 | 2026-09-03 | 1 |
@@ -28,22 +27,23 @@ Contains topicwise list of solved problems.
 | 2026-11-29 | 2 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 3 |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 2 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 12 | 26% |
-| Dynamic Programming | 9 | 20% |
-| String | 9 | 20% |
+| Database | 12 | 25% |
+| Dynamic Programming | 9 | 19% |
+| String | 9 | 19% |
 | Array | 8 | 17% |
 | Math | 8 | 17% |
-| Divide and Conquer | 5 | 11% |
-| Hash Table | 5 | 11% |
-| Breadth-First Search | 4 | 9% |
-| Linked List | 3 | 7% |
-| Matrix | 3 | 7% |
+| Divide and Conquer | 5 | 10% |
+| Hash Table | 5 | 10% |
+| Breadth-First Search | 4 | 8% |
+| Linked List | 3 | 6% |
+| Matrix | 3 | 6% |
 
 ## Topics
 
