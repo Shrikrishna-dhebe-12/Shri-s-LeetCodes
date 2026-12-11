@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-11-26T19:03:38.437Z",
+  "updatedAt": "2026-12-11T11:06:39.885Z",
   "problems": [
+    {
+      "frontendId": "2640",
+      "title": "Find the Score of All Prefixes of an Array",
+      "slug": "find-the-score-of-all-prefixes-of-an-array",
+      "problemName": "2640-find-the-score-of-all-prefixes-of-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-score-of-all-prefixes-of-an-array/",
+      "folderPath": "leet/2640-find-the-score-of-all-prefixes-of-an-array/",
+      "readmePath": "leet/2640-find-the-score-of-all-prefixes-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2640-find-the-score-of-all-prefixes-of-an-array.py",
+          "path": "leet/2640-find-the-score-of-all-prefixes-of-an-array/2640-find-the-score-of-all-prefixes-of-an-array.py",
+          "sha": "35dd2a8fbf3488e89960967d267052e208d69616",
+          "lastSyncedAt": "2026-12-11T11:06:39.885Z"
+        }
+      ]
+    },
     {
       "frontendId": "2983",
       "title": "Palindrome Rearrangement Queries",
