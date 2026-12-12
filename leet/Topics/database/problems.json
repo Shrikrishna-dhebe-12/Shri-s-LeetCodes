@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T11:20:48.056Z",
+  "updatedAt": "2026-12-12T11:22:23.904Z",
   "problems": [
     {
       "frontendId": "175",
@@ -304,6 +304,26 @@
           "path": "leet/3451-find-invalid-ip-addresses/3451-find-invalid-ip-addresses.sql",
           "sha": "86ed8ad982d9eaa28367de1f0bf654b9bdc36922",
           "lastSyncedAt": "2026-12-12T11:20:48.056Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3482",
+      "title": "Analyze Organization Hierarchy",
+      "slug": "analyze-organization-hierarchy",
+      "problemName": "3482-analyze-organization-hierarchy",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/analyze-organization-hierarchy/",
+      "folderPath": "leet/3482-analyze-organization-hierarchy/",
+      "readmePath": "leet/3482-analyze-organization-hierarchy/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "3482-analyze-organization-hierarchy.sql",
+          "path": "leet/3482-analyze-organization-hierarchy/3482-analyze-organization-hierarchy.sql",
+          "sha": "49435cfdc8db733a6f837cc75abb055f31fab2d4",
+          "lastSyncedAt": "2026-12-12T11:22:23.904Z"
         }
       ]
     }
