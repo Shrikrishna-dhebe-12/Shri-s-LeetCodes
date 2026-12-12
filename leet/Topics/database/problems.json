@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-26T19:04:11.404Z",
+  "updatedAt": "2026-12-12T11:17:16.702Z",
   "problems": [
     {
       "frontendId": "175",
@@ -204,6 +204,26 @@
           "path": "leet/0511-game-play-analysis-i/0511-game-play-analysis-i.sql",
           "sha": "94b41e3d6070b1cfb7cb5e7a249a9d42d3def9a5",
           "lastSyncedAt": "2026-11-26T19:04:06.418Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "595",
+      "title": "Big Countries",
+      "slug": "big-countries",
+      "problemName": "0595-big-countries",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/big-countries/",
+      "folderPath": "leet/0595-big-countries/",
+      "readmePath": "leet/0595-big-countries/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0595-big-countries.sql",
+          "path": "leet/0595-big-countries/0595-big-countries.sql",
+          "sha": "25691c7cfcf88cd6d092844df3668c4dafa3494b",
+          "lastSyncedAt": "2026-12-12T11:17:16.702Z"
         }
       ]
     },
