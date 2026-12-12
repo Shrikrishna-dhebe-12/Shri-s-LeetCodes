@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T11:22:23.904Z",
+  "updatedAt": "2026-12-12T11:25:09.289Z",
   "problems": [
     {
       "frontendId": "175",
@@ -324,6 +324,26 @@
           "path": "leet/3482-analyze-organization-hierarchy/3482-analyze-organization-hierarchy.sql",
           "sha": "49435cfdc8db733a6f837cc75abb055f31fab2d4",
           "lastSyncedAt": "2026-12-12T11:22:23.904Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3521",
+      "title": "Find Product Recommendation Pairs",
+      "slug": "find-product-recommendation-pairs",
+      "problemName": "3521-find-product-recommendation-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-product-recommendation-pairs/",
+      "folderPath": "leet/3521-find-product-recommendation-pairs/",
+      "readmePath": "leet/3521-find-product-recommendation-pairs/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "3521-find-product-recommendation-pairs.sql",
+          "path": "leet/3521-find-product-recommendation-pairs/3521-find-product-recommendation-pairs.sql",
+          "sha": "41e2d335025b1f9320ae3853a09f0ece78857720",
+          "lastSyncedAt": "2026-12-12T11:25:09.289Z"
         }
       ]
     }
