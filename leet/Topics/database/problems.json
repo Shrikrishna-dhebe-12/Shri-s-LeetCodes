@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T11:18:37.906Z",
+  "updatedAt": "2026-12-12T11:20:48.056Z",
   "problems": [
     {
       "frontendId": "175",
@@ -284,6 +284,26 @@
           "path": "leet/1084-sales-analysis-iii/1084-sales-analysis-iii.sql",
           "sha": "1af5faba642e36164627551941d34f048973444e",
           "lastSyncedAt": "2026-11-26T19:03:35.118Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3451",
+      "title": "Find Invalid IP Addresses",
+      "slug": "find-invalid-ip-addresses",
+      "problemName": "3451-find-invalid-ip-addresses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-invalid-ip-addresses/",
+      "folderPath": "leet/3451-find-invalid-ip-addresses/",
+      "readmePath": "leet/3451-find-invalid-ip-addresses/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "3451-find-invalid-ip-addresses.sql",
+          "path": "leet/3451-find-invalid-ip-addresses/3451-find-invalid-ip-addresses.sql",
+          "sha": "86ed8ad982d9eaa28367de1f0bf654b9bdc36922",
+          "lastSyncedAt": "2026-12-12T11:20:48.056Z"
         }
       ]
     }
