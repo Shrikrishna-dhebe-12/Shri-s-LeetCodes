@@ -166,6 +166,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0183-customers-who-never-order](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0183-customers-who-never-order/) | Easy |
+| [0595-big-countries](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0595-big-countries/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
