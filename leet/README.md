@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 50 | 17 | 16 | 17 |
+| 51 | 17 | 17 | 17 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 25 |
+| 2 days | 2 days | 26 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-31 | 3 |
 | 2026-09-01 | 1 |
 | 2026-09-03 | 1 |
 | 2026-09-05 | 4 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 3 |
 | 2026-12-09 | 2 |
 | 2026-12-11 | 3 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
