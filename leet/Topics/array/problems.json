@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T17:06:43.952Z",
+  "updatedAt": "2026-12-13T17:08:07.402Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "leet/0188-best-time-to-buy-and-sell-stock-iv/0188-best-time-to-buy-and-sell-stock-iv.py",
           "sha": "c7bd41409115a646b792b8aa774c2e15039bf17e",
           "lastSyncedAt": "2026-12-13T17:06:43.952Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "leet/0189-rotate-array/",
+      "readmePath": "leet/0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0189-rotate-array.py",
+          "path": "leet/0189-rotate-array/0189-rotate-array.py",
+          "sha": "ea0cb4cfeeadf97077566db325fbcb7915141538",
+          "lastSyncedAt": "2026-12-13T17:08:07.402Z"
         }
       ]
     },
