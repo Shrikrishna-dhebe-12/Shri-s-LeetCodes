@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 56 | 19 | 18 | 19 |
+| 57 | 19 | 18 | 20 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 26 |
+| 3 days | 3 days | 27 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-01 | 1 |
 | 2026-09-03 | 1 |
 | 2026-09-05 | 4 |
 | 2026-09-08 | 5 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-11 | 3 |
 | 2026-12-12 | 6 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 17 | 30% |
-| Array | 10 | 18% |
-| Dynamic Programming | 9 | 16% |
+| Array | 11 | 19% |
+| Dynamic Programming | 10 | 18% |
 | String | 9 | 16% |
 | Math | 8 | 14% |
 | Divide and Conquer | 5 | 9% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Array](Topics/array/) | 11 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -63,7 +63,7 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 9 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 10 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
