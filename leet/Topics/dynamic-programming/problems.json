@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-06T08:36:48.780Z",
+  "updatedAt": "2026-12-13T17:06:43.952Z",
   "problems": [
     {
       "frontendId": "10",
@@ -124,6 +124,26 @@
           "path": "leet/0070-climbing-stairs/0070-climbing-stairs.py",
           "sha": "38e64b5c34e135a5a054a6e5dd699afd52d037bf",
           "lastSyncedAt": "2026-11-26T18:58:35.544Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "188",
+      "title": "Best Time to Buy and Sell Stock IV",
+      "slug": "best-time-to-buy-and-sell-stock-iv",
+      "problemName": "0188-best-time-to-buy-and-sell-stock-iv",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+      "folderPath": "leet/0188-best-time-to-buy-and-sell-stock-iv/",
+      "readmePath": "leet/0188-best-time-to-buy-and-sell-stock-iv/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0188-best-time-to-buy-and-sell-stock-iv.py",
+          "path": "leet/0188-best-time-to-buy-and-sell-stock-iv/0188-best-time-to-buy-and-sell-stock-iv.py",
+          "sha": "c7bd41409115a646b792b8aa774c2e15039bf17e",
+          "lastSyncedAt": "2026-12-13T17:06:43.952Z"
         }
       ]
     },
