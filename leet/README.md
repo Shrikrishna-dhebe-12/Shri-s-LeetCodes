@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 57 | 19 | 18 | 20 |
+| 59 | 20 | 19 | 20 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-11 | 3 |
 | 2026-12-12 | 6 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 17 | 30% |
-| Array | 11 | 19% |
-| Dynamic Programming | 10 | 18% |
-| String | 9 | 16% |
-| Math | 8 | 14% |
-| Divide and Conquer | 5 | 9% |
-| Hash Table | 5 | 9% |
+| Database | 18 | 31% |
+| Array | 12 | 20% |
+| Dynamic Programming | 10 | 17% |
+| Math | 9 | 15% |
+| String | 9 | 15% |
+| Divide and Conquer | 5 | 8% |
+| Hash Table | 5 | 8% |
 | Breadth-First Search | 4 | 7% |
 | Linked List | 3 | 5% |
 | Matrix | 3 | 5% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 11 |
+| [Array](Topics/array/) | 12 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Complete Knapsack](Topics/complete-knapsack/) | 1 |
 | [Concurrency](Topics/concurrency/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Database](Topics/database/) | 18 |
+| [Database](Topics/database/) | 19 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
@@ -69,7 +69,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -82,5 +82,5 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 9 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 2 |
+| [Two Pointers](Topics/two-pointers/) | 3 |
 <!---LeetHub Summary End-->
