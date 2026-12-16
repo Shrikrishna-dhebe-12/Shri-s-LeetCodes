@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-11-26T19:02:17.545Z",
+  "updatedAt": "2026-12-16T14:16:53.282Z",
   "problems": [
+    {
+      "frontendId": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "problemName": "0051-n-queens",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+      "folderPath": "leet/0051-n-queens/",
+      "readmePath": "leet/0051-n-queens/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0051-n-queens.py",
+          "path": "leet/0051-n-queens/0051-n-queens.py",
+          "sha": "781adfdaae8b3117d36ceab2c03f58bd0f33a080",
+          "lastSyncedAt": "2026-12-16T14:16:53.282Z"
+        }
+      ]
+    },
     {
       "frontendId": "282",
       "title": "Expression Add Operators",
