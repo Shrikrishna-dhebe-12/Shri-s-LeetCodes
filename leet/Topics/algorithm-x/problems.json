@@ -5,7 +5,7 @@
     "name": "Algorithm X",
     "tagId": "95488"
   },
-  "updatedAt": "2026-12-16T14:16:53.282Z",
+  "updatedAt": "2026-12-16T14:23:16.433Z",
   "problems": [
     {
       "frontendId": "51",
@@ -24,6 +24,26 @@
           "path": "leet/0051-n-queens/0051-n-queens.py",
           "sha": "781adfdaae8b3117d36ceab2c03f58bd0f33a080",
           "lastSyncedAt": "2026-12-16T14:16:53.282Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "52",
+      "title": "N-Queens II",
+      "slug": "n-queens-ii",
+      "problemName": "0052-n-queens-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens-ii/",
+      "folderPath": "leet/0052-n-queens-ii/",
+      "readmePath": "leet/0052-n-queens-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0052-n-queens-ii.py",
+          "path": "leet/0052-n-queens-ii/0052-n-queens-ii.py",
+          "sha": "29a839027d5d358f5b2f5469b2cd11028a26e175",
+          "lastSyncedAt": "2026-12-16T14:23:16.433Z"
         }
       ]
     }
