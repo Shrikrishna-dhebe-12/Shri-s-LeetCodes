@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-13T17:08:07.402Z",
+  "updatedAt": "2026-12-16T14:08:36.435Z",
   "problems": [
     {
       "frontendId": "27",
@@ -63,7 +63,7 @@
           "filename": "0189-rotate-array.py",
           "path": "leet/0189-rotate-array/0189-rotate-array.py",
           "sha": "ea0cb4cfeeadf97077566db325fbcb7915141538",
-          "lastSyncedAt": "2026-12-13T17:08:07.402Z"
+          "lastSyncedAt": "2026-12-16T14:08:36.435Z"
         }
       ]
     }
