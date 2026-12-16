@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T14:08:45.664Z",
+  "updatedAt": "2026-12-16T14:09:14.620Z",
   "problems": [
     {
       "frontendId": "10",
@@ -24,6 +24,26 @@
           "path": "leet/0010-regular-expression-matching/0010-regular-expression-matching.py",
           "sha": "4ddf2cbdbff217a6256895346c89ec0f42ebf08b",
           "lastSyncedAt": "2026-11-26T18:58:23.620Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "32",
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "problemName": "0032-longest-valid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+      "folderPath": "leet/0032-longest-valid-parentheses/",
+      "readmePath": "leet/0032-longest-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0032-longest-valid-parentheses.py",
+          "path": "leet/0032-longest-valid-parentheses/0032-longest-valid-parentheses.py",
+          "sha": "b370f629ad5d065e1059ba9c3b0563b8d4e579e5",
+          "lastSyncedAt": "2026-12-16T14:09:14.620Z"
         }
       ]
     },
