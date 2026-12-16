@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T08:58:52.529Z",
+  "updatedAt": "2026-12-16T14:09:14.620Z",
   "problems": [
     {
       "frontendId": "6",
@@ -84,6 +84,26 @@
           "path": "leet/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.py",
           "sha": "4c3958bd2350df9dae6ed592ee83fb0e5823804f",
           "lastSyncedAt": "2026-11-26T18:59:56.554Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "32",
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "problemName": "0032-longest-valid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+      "folderPath": "leet/0032-longest-valid-parentheses/",
+      "readmePath": "leet/0032-longest-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0032-longest-valid-parentheses.py",
+          "path": "leet/0032-longest-valid-parentheses/0032-longest-valid-parentheses.py",
+          "sha": "b370f629ad5d065e1059ba9c3b0563b8d4e579e5",
+          "lastSyncedAt": "2026-12-16T14:09:14.620Z"
         }
       ]
     },
