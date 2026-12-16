@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T14:08:57.590Z",
+  "updatedAt": "2026-12-16T14:09:00.483Z",
   "problems": [
     {
       "frontendId": "175",
@@ -363,7 +363,7 @@
           "filename": "3482-analyze-organization-hierarchy.sql",
           "path": "leet/3482-analyze-organization-hierarchy/3482-analyze-organization-hierarchy.sql",
           "sha": "49435cfdc8db733a6f837cc75abb055f31fab2d4",
-          "lastSyncedAt": "2026-12-12T11:22:23.904Z"
+          "lastSyncedAt": "2026-12-16T14:09:00.483Z"
         }
       ]
     },
