@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T14:09:06.290Z",
+  "updatedAt": "2026-12-16T14:09:09.739Z",
   "problems": [
     {
       "frontendId": "175",
@@ -263,7 +263,7 @@
           "filename": "0595-big-countries.sql",
           "path": "leet/0595-big-countries/0595-big-countries.sql",
           "sha": "25691c7cfcf88cd6d092844df3668c4dafa3494b",
-          "lastSyncedAt": "2026-12-12T11:17:16.702Z"
+          "lastSyncedAt": "2026-12-16T14:09:09.739Z"
         }
       ]
     },
