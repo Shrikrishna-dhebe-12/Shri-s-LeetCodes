@@ -202,8 +202,10 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0052-n-queens-ii/) | Hard |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0052-n-queens-ii/) | Hard |
 <!---LeetCode Topics End-->
