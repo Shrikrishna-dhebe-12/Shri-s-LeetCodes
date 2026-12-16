@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 60 | 20 | 19 | 21 |
+| 61 | 20 | 19 | 22 |
 
 ## Activity
 
@@ -28,29 +28,30 @@ Contains topicwise list of solved problems.
 | 2026-12-11 | 3 |
 | 2026-12-12 | 6 |
 | 2026-12-13 | 3 |
-| 2026-12-16 | 1 |
+| 2026-12-16 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 18 | 30% |
-| Array | 13 | 22% |
-| Dynamic Programming | 10 | 17% |
+| Array | 14 | 23% |
+| Dynamic Programming | 10 | 16% |
 | Math | 9 | 15% |
 | String | 9 | 15% |
 | Hash Table | 6 | 10% |
 | Divide and Conquer | 5 | 8% |
 | Breadth-First Search | 4 | 7% |
+| Backtracking | 3 | 5% |
 | Linked List | 3 | 5% |
-| Matrix | 3 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 13 |
-| [Backtracking](Topics/backtracking/) | 2 |
+| [Algorithm X](Topics/algorithm-x/) | 1 |
+| [Array](Topics/array/) | 14 |
+| [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
