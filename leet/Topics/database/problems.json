@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-13T17:12:28.430Z",
+  "updatedAt": "2026-12-16T14:08:30.191Z",
   "problems": [
     {
       "frontendId": "175",
@@ -203,7 +203,7 @@
           "filename": "0196-delete-duplicate-emails.sql",
           "path": "leet/0196-delete-duplicate-emails/0196-delete-duplicate-emails.sql",
           "sha": "d91ef0c95dba2abfdc5c3e8d4a6339cb3e9392b5",
-          "lastSyncedAt": "2026-12-13T17:12:28.430Z"
+          "lastSyncedAt": "2026-12-16T14:08:30.191Z"
         }
       ]
     },
