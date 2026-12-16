@@ -176,6 +176,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0001-two-sum/) | Easy |
+| [0041-first-missing-positive](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0041-first-missing-positive/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0189-rotate-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0189-rotate-array/) | Medium |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
@@ -195,4 +196,5 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0001-two-sum/) | Easy |
+| [0041-first-missing-positive](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0041-first-missing-positive/) | Hard |
 <!---LeetCode Topics End-->
