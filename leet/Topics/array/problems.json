@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T14:29:24.598Z",
+  "updatedAt": "2026-12-16T14:32:36.827Z",
   "problems": [
     {
       "frontendId": "1",
@@ -244,6 +244,26 @@
           "path": "leet/1162-as-far-from-land-as-possible/1162-as-far-from-land-as-possible.py",
           "sha": "37f6282ad9be779e83da317246ab995ce2bdc304",
           "lastSyncedAt": "2026-11-26T19:04:13.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1470",
+      "title": "Shuffle the Array",
+      "slug": "shuffle-the-array",
+      "problemName": "1470-shuffle-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-the-array/",
+      "folderPath": "leet/1470-shuffle-the-array/",
+      "readmePath": "leet/1470-shuffle-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1470-shuffle-the-array.py",
+          "path": "leet/1470-shuffle-the-array/1470-shuffle-the-array.py",
+          "sha": "769941ab10f0b4fe27ec0dc2f99c14777ced32a3",
+          "lastSyncedAt": "2026-12-16T14:32:36.827Z"
         }
       ]
     },
