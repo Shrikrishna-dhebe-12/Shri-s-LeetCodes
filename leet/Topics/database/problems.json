@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T14:09:03.336Z",
+  "updatedAt": "2026-12-16T14:09:06.290Z",
   "problems": [
     {
       "frontendId": "175",
@@ -283,7 +283,7 @@
           "filename": "0596-classes-with-at-least-5-students.sql",
           "path": "leet/0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.sql",
           "sha": "9dacd1a15b7e96263025e407b5a5598a9934a619",
-          "lastSyncedAt": "2026-12-12T11:18:37.906Z"
+          "lastSyncedAt": "2026-12-16T14:09:06.290Z"
         }
       ]
     },
