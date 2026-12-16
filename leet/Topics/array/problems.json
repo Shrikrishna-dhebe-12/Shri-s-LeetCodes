@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T14:09:28.590Z",
+  "updatedAt": "2026-12-16T14:09:34.115Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "2640-find-the-score-of-all-prefixes-of-an-array.py",
           "path": "leet/2640-find-the-score-of-all-prefixes-of-an-array/2640-find-the-score-of-all-prefixes-of-an-array.py",
           "sha": "35dd2a8fbf3488e89960967d267052e208d69616",
-          "lastSyncedAt": "2026-12-11T11:06:39.885Z"
+          "lastSyncedAt": "2026-12-16T14:09:34.115Z"
         }
       ]
     },
