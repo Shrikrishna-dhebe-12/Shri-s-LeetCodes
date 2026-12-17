@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 65 | 23 | 19 | 23 |
+| 66 | 23 | 19 | 24 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 28 |
+| 2 days | 3 days | 29 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-05 | 4 |
 | 2026-09-08 | 5 |
 | 2026-09-09 | 1 |
 | 2026-10-02 | 1 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 6 |
 | 2026-12-13 | 3 |
 | 2026-12-16 | 6 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 18 | 28% |
+| Database | 19 | 29% |
 | Array | 17 | 26% |
 | Dynamic Programming | 10 | 15% |
 | Math | 9 | 14% |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Complete Knapsack](Topics/complete-knapsack/) | 1 |
 | [Concurrency](Topics/concurrency/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Database](Topics/database/) | 20 |
+| [Database](Topics/database/) | 21 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
