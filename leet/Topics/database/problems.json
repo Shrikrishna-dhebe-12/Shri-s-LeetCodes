@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T14:10:32.799Z",
+  "updatedAt": "2026-12-17T14:24:28.103Z",
   "problems": [
     {
       "frontendId": "175",
@@ -404,6 +404,26 @@
           "path": "leet/3521-find-product-recommendation-pairs/3521-find-product-recommendation-pairs.sql",
           "sha": "41e2d335025b1f9320ae3853a09f0ece78857720",
           "lastSyncedAt": "2026-12-16T14:08:57.590Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3554",
+      "title": "Find Category Recommendation Pairs",
+      "slug": "find-category-recommendation-pairs",
+      "problemName": "3554-find-category-recommendation-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-category-recommendation-pairs/",
+      "folderPath": "leet/3554-find-category-recommendation-pairs/",
+      "readmePath": "leet/3554-find-category-recommendation-pairs/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "3554-find-category-recommendation-pairs.sql",
+          "path": "leet/3554-find-category-recommendation-pairs/3554-find-category-recommendation-pairs.sql",
+          "sha": "c6ecf403d3383dc4709258b8942fe04e61f2c177",
+          "lastSyncedAt": "2026-12-17T14:24:28.103Z"
         }
       ]
     }
