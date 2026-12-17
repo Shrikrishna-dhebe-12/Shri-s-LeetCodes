@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-17T14:24:28.103Z",
+  "updatedAt": "2026-12-17T14:26:02.436Z",
   "problems": [
     {
       "frontendId": "175",
@@ -344,6 +344,26 @@
           "path": "leet/1084-sales-analysis-iii/1084-sales-analysis-iii.sql",
           "sha": "1af5faba642e36164627551941d34f048973444e",
           "lastSyncedAt": "2026-12-16T14:10:32.799Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3421",
+      "title": "Find Students Who Improved",
+      "slug": "find-students-who-improved",
+      "problemName": "3421-find-students-who-improved",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-students-who-improved/",
+      "folderPath": "leet/3421-find-students-who-improved/",
+      "readmePath": "leet/3421-find-students-who-improved/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "3421-find-students-who-improved.sql",
+          "path": "leet/3421-find-students-who-improved/3421-find-students-who-improved.sql",
+          "sha": "0b8d1ce63205a809d81d8132b8c7c49e55541873",
+          "lastSyncedAt": "2026-12-17T14:26:02.436Z"
         }
       ]
     },
