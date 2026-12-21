@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-26T19:03:46.566Z",
+  "updatedAt": "2026-12-21T15:12:26.426Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "leet/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.py",
           "sha": "bfa67bfe578a284a17c4614608f3a5016d77302b",
           "lastSyncedAt": "2026-11-26T18:59:00.949Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "146",
+      "title": "LRU Cache",
+      "slug": "lru-cache",
+      "problemName": "0146-lru-cache",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lru-cache/",
+      "folderPath": "leet/0146-lru-cache/",
+      "readmePath": "leet/0146-lru-cache/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0146-lru-cache.py",
+          "path": "leet/0146-lru-cache/0146-lru-cache.py",
+          "sha": "78c77395834145211a8357407070cdc5c0be357e",
+          "lastSyncedAt": "2026-12-21T15:12:26.426Z"
         }
       ]
     },
