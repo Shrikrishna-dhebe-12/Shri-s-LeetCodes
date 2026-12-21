@@ -205,6 +205,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0001-two-sum](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0001-two-sum/) | Easy |
 | [0041-first-missing-positive](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0041-first-missing-positive/) | Hard |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
+| [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -223,12 +224,15 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
+| [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
+| [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
+| [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 <!---LeetCode Topics End-->
