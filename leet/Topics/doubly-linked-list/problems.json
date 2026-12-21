@@ -5,7 +5,7 @@
     "name": "Doubly-Linked List",
     "tagId": "61058"
   },
-  "updatedAt": "2026-12-21T15:12:26.426Z",
+  "updatedAt": "2026-12-21T15:14:40.058Z",
   "problems": [
     {
       "frontendId": "146",
@@ -44,6 +44,26 @@
           "path": "leet/0432-all-oone-data-structure/0432-all-oone-data-structure.py",
           "sha": "b406682187c68841af9598d30f4f08bb8f148ea4",
           "lastSyncedAt": "2026-11-26T19:03:46.566Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "460",
+      "title": "LFU Cache",
+      "slug": "lfu-cache",
+      "problemName": "0460-lfu-cache",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/lfu-cache/",
+      "folderPath": "leet/0460-lfu-cache/",
+      "readmePath": "leet/0460-lfu-cache/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0460-lfu-cache.py",
+          "path": "leet/0460-lfu-cache/0460-lfu-cache.py",
+          "sha": "3889fd5b7661a910088795f739be3a81696bd753",
+          "lastSyncedAt": "2026-12-21T15:14:40.058Z"
         }
       ]
     }
