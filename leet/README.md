@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 67 | 23 | 20 | 24 |
+| 68 | 23 | 21 | 24 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 3 days | 29 |
+| 1 days | 3 days | 30 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-08 | 5 |
 | 2026-09-09 | 1 |
 | 2026-10-02 | 1 |
 | 2026-11-23 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 3 |
 | 2026-12-16 | 6 |
 | 2026-12-17 | 2 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 20 | 30% |
+| Database | 20 | 29% |
 | Array | 17 | 25% |
 | Dynamic Programming | 10 | 15% |
 | Math | 9 | 13% |
 | String | 9 | 13% |
-| Hash Table | 6 | 9% |
+| Hash Table | 7 | 10% |
 | Divide and Conquer | 5 | 7% |
 | Backtracking | 4 | 6% |
 | Breadth-First Search | 4 | 6% |
-| Linked List | 3 | 4% |
+| Linked List | 4 | 6% |
 
 ## Topics
 
@@ -61,16 +61,16 @@ Contains topicwise list of solved problems.
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 22 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
-| [Design](Topics/design/) | 2 |
+| [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
-| [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
+| [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 11 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
-| [Linked List](Topics/linked-list/) | 3 |
+| [Linked List](Topics/linked-list/) | 4 |
 | [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
