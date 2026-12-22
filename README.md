@@ -150,11 +150,13 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0014-longest-common-prefix/) | Easy |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 ## Greedy
@@ -199,6 +201,7 @@ My current focus is to build a strong foundation before moving towards more comp
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0189-rotate-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0189-rotate-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -241,4 +244,8 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
