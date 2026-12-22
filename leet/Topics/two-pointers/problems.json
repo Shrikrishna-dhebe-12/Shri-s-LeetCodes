@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T14:09:58.168Z",
+  "updatedAt": "2026-12-22T17:41:42.010Z",
   "problems": [
+    {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "problemName": "0005-longest-palindromic-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "folderPath": "leet/0005-longest-palindromic-substring/",
+      "readmePath": "leet/0005-longest-palindromic-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0005-longest-palindromic-substring.py",
+          "path": "leet/0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
+          "sha": "b466559e620f9c3f2c7855f5f9d7bcbb4a3373cd",
+          "lastSyncedAt": "2026-12-22T17:41:42.010Z"
+        }
+      ]
+    },
     {
       "frontendId": "27",
       "title": "Remove Element",
