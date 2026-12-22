@@ -197,6 +197,7 @@ My current focus is to build a strong foundation before moving towards more comp
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0007-reverse-integer/) | Medium |
 | [0189-rotate-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0189-rotate-array/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
