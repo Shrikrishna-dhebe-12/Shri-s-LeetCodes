@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T14:08:36.435Z",
+  "updatedAt": "2026-12-22T17:43:40.254Z",
   "problems": [
     {
       "frontendId": "2",
@@ -24,6 +24,26 @@
           "path": "leet/0002-add-two-numbers/0002-add-two-numbers.py",
           "sha": "cecd3ec1dc788179c298d569fb68114d348cfee8",
           "lastSyncedAt": "2026-11-26T19:02:28.205Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "problemName": "0007-reverse-integer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+      "folderPath": "leet/0007-reverse-integer/",
+      "readmePath": "leet/0007-reverse-integer/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0007-reverse-integer.py",
+          "path": "leet/0007-reverse-integer/0007-reverse-integer.py",
+          "sha": "5659f4887a6cf2d9efa9a7808cd646e7ac9a11a3",
+          "lastSyncedAt": "2026-12-22T17:43:40.254Z"
         }
       ]
     },
