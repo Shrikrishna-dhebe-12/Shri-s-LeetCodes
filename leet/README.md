@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 68 | 23 | 21 | 24 |
+| 70 | 23 | 22 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 30 |
+| 2 days | 3 days | 31 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-09 | 1 |
 | 2026-10-02 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-27 | 1 |
@@ -28,22 +27,23 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 3 |
 | 2026-12-16 | 6 |
 | 2026-12-17 | 2 |
-| 2026-12-21 | 1 |
+| 2026-12-21 | 2 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 20 | 29% |
-| Array | 17 | 25% |
-| Dynamic Programming | 10 | 15% |
+| Array | 17 | 24% |
+| Dynamic Programming | 10 | 14% |
+| String | 10 | 14% |
+| Hash Table | 9 | 13% |
 | Math | 9 | 13% |
-| String | 9 | 13% |
-| Hash Table | 7 | 10% |
 | Divide and Conquer | 5 | 7% |
+| Linked List | 5 | 7% |
 | Backtracking | 4 | 6% |
 | Breadth-First Search | 4 | 6% |
-| Linked List | 4 | 6% |
 
 ## Topics
 
@@ -61,16 +61,16 @@ Contains topicwise list of solved problems.
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 22 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
-| [Design](Topics/design/) | 3 |
+| [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
-| [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
+| [Doubly-Linked List](Topics/doubly-linked-list/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 11 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 7 |
+| [Hash Table](Topics/hash-table/) | 9 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
-| [Linked List](Topics/linked-list/) | 4 |
+| [Linked List](Topics/linked-list/) | 5 |
 | [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -79,10 +79,10 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Simulation](Topics/simulation/) | 1 |
-| [Sliding Window](Topics/sliding-window/) | 1 |
+| [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 10 |
+| [String](Topics/string/) | 11 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 3 |
