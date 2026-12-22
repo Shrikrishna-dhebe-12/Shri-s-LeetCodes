@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T17:38:45.451Z",
+  "updatedAt": "2026-12-22T17:41:42.010Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "leet/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "020d7b07637966e2dde0f74af64b1b3aa32a6bde",
           "lastSyncedAt": "2026-12-22T17:38:45.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "problemName": "0005-longest-palindromic-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "folderPath": "leet/0005-longest-palindromic-substring/",
+      "readmePath": "leet/0005-longest-palindromic-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0005-longest-palindromic-substring.py",
+          "path": "leet/0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
+          "sha": "b466559e620f9c3f2c7855f5f9d7bcbb4a3373cd",
+          "lastSyncedAt": "2026-12-22T17:41:42.010Z"
         }
       ]
     },
