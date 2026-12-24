@@ -188,6 +188,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0051-n-queens](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0051-n-queens/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0189-rotate-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0189-rotate-array/) | Medium |
+| [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
 | [1470-shuffle-the-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1470-shuffle-the-array/) | Easy |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
 ## Prefix Sum
@@ -212,6 +213,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0041-first-missing-positive](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0041-first-missing-positive/) | Hard |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
 | [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
+| [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -249,4 +251,12 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
 <!---LeetCode Topics End-->
