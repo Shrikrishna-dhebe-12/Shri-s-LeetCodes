@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T16:51:31.074Z",
+  "updatedAt": "2026-12-24T16:53:34.523Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "leet/0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.py",
           "sha": "face64f87a2e2173d074aee3139ac81aba94c7b0",
           "lastSyncedAt": "2026-11-26T19:01:28.344Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "448",
+      "title": "Find All Numbers Disappeared in an Array",
+      "slug": "find-all-numbers-disappeared-in-an-array",
+      "problemName": "0448-find-all-numbers-disappeared-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+      "folderPath": "leet/0448-find-all-numbers-disappeared-in-an-array/",
+      "readmePath": "leet/0448-find-all-numbers-disappeared-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0448-find-all-numbers-disappeared-in-an-array.py",
+          "path": "leet/0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.py",
+          "sha": "169636831ed4fc5cb9f45ae555de9fe6ced4b5ba",
+          "lastSyncedAt": "2026-12-24T16:53:34.523Z"
         }
       ]
     },
