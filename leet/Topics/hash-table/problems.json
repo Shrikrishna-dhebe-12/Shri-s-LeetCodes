@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T17:38:45.451Z",
+  "updatedAt": "2026-12-24T16:51:31.074Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "leet/0460-lfu-cache/0460-lfu-cache.py",
           "sha": "3889fd5b7661a910088795f739be3a81696bd753",
           "lastSyncedAt": "2026-12-21T15:14:40.058Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "leet/0645-set-mismatch/",
+      "readmePath": "leet/0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0645-set-mismatch.py",
+          "path": "leet/0645-set-mismatch/0645-set-mismatch.py",
+          "sha": "0298bbf32357a5d6857b99bcbcc51f2460166ba0",
+          "lastSyncedAt": "2026-12-24T16:51:31.074Z"
         }
       ]
     },
