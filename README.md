@@ -189,6 +189,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0189-rotate-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0189-rotate-array/) | Medium |
 | [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1470-shuffle-the-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1470-shuffle-the-array/) | Easy |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
 ## Prefix Sum
@@ -214,6 +215,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
 | [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 | [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -259,4 +261,9 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->
