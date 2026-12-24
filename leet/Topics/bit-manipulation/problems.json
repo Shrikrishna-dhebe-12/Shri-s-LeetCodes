@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-24T16:51:31.074Z",
+  "problems": [
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "leet/0645-set-mismatch/",
+      "readmePath": "leet/0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0645-set-mismatch.py",
+          "path": "leet/0645-set-mismatch/0645-set-mismatch.py",
+          "sha": "0298bbf32357a5d6857b99bcbcc51f2460166ba0",
+          "lastSyncedAt": "2026-12-24T16:51:31.074Z"
+        }
+      ]
+    }
+  ]
+}
