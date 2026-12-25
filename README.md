@@ -174,6 +174,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0183-customers-who-never-order](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0183-customers-who-never-order/) | Easy |
 | [0196-delete-duplicate-emails](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
+| [0584-find-customer-referee](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0595-big-countries/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0620-not-boring-movies](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0620-not-boring-movies/) | Easy |
