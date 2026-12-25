@@ -176,6 +176,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0595-big-countries](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0595-big-countries/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0596-classes-with-at-least-5-students/) | Easy |
+| [0620-not-boring-movies](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0620-not-boring-movies/) | Easy |
 | [3421-find-students-who-improved](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/3421-find-students-who-improved/) | Medium |
 | [3451-find-invalid-ip-addresses](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/3451-find-invalid-ip-addresses/) | Hard |
 | [3482-analyze-organization-hierarchy](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/3482-analyze-organization-hierarchy/) | Hard |
