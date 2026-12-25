@@ -170,6 +170,7 @@ My current focus is to build a strong foundation before moving towards more comp
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0183-customers-who-never-order](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0183-customers-who-never-order/) | Easy |
 | [0196-delete-duplicate-emails](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
