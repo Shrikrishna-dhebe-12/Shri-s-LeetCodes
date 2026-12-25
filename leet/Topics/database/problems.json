@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-25T16:29:36.045Z",
+  "updatedAt": "2026-12-25T16:30:57.403Z",
   "problems": [
     {
       "frontendId": "175",
@@ -284,6 +284,26 @@
           "path": "leet/0584-find-customer-referee/0584-find-customer-referee.sql",
           "sha": "67035e7e3a93ceb8a9451724114203026e7b3eb5",
           "lastSyncedAt": "2026-12-25T16:29:36.045Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "586",
+      "title": "Customer Placing the Largest Number of Orders",
+      "slug": "customer-placing-the-largest-number-of-orders",
+      "problemName": "0586-customer-placing-the-largest-number-of-orders",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/",
+      "folderPath": "leet/0586-customer-placing-the-largest-number-of-orders/",
+      "readmePath": "leet/0586-customer-placing-the-largest-number-of-orders/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0586-customer-placing-the-largest-number-of-orders.sql",
+          "path": "leet/0586-customer-placing-the-largest-number-of-orders/0586-customer-placing-the-largest-number-of-orders.sql",
+          "sha": "a76310853d1e1fb4c838bb175ce5e3607120e5ef",
+          "lastSyncedAt": "2026-12-25T16:30:57.403Z"
         }
       ]
     },
