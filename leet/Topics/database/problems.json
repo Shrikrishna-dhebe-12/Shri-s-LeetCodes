@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-25T16:27:54.421Z",
+  "updatedAt": "2026-12-25T16:28:46.264Z",
   "problems": [
     {
       "frontendId": "175",
@@ -324,6 +324,26 @@
           "path": "leet/0601-human-traffic-of-stadium/0601-human-traffic-of-stadium.sql",
           "sha": "cf163225df9343a324faa55116464ea2b265591f",
           "lastSyncedAt": "2026-11-26T19:03:58.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "620",
+      "title": "Not Boring Movies",
+      "slug": "not-boring-movies",
+      "problemName": "0620-not-boring-movies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/not-boring-movies/",
+      "folderPath": "leet/0620-not-boring-movies/",
+      "readmePath": "leet/0620-not-boring-movies/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0620-not-boring-movies.sql",
+          "path": "leet/0620-not-boring-movies/0620-not-boring-movies.sql",
+          "sha": "d7799c0db3f1e534ee036cd6e19a08e21dbec317",
+          "lastSyncedAt": "2026-12-25T16:28:46.264Z"
         }
       ]
     },
