@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 77 | 28 | 24 | 25 |
+| 78 | 28 | 25 | 25 |
 
 ## Activity
 
@@ -28,14 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 2 |
 | 2026-12-22 | 3 |
 | 2026-12-24 | 2 |
-| 2026-12-25 | 3 |
+| 2026-12-25 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 23 | 30% |
-| Array | 19 | 25% |
+| Database | 24 | 31% |
+| Array | 19 | 24% |
 | Dynamic Programming | 11 | 14% |
 | Hash Table | 11 | 14% |
 | String | 11 | 14% |
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Complete Knapsack](Topics/complete-knapsack/) | 1 |
 | [Concurrency](Topics/concurrency/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Database](Topics/database/) | 25 |
+| [Database](Topics/database/) | 26 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
