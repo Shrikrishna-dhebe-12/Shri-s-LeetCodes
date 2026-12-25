@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-25T16:33:12.469Z",
+  "updatedAt": "2026-12-25T16:34:14.975Z",
   "problems": [
     {
       "frontendId": "175",
@@ -404,6 +404,26 @@
           "path": "leet/1084-sales-analysis-iii/1084-sales-analysis-iii.sql",
           "sha": "1af5faba642e36164627551941d34f048973444e",
           "lastSyncedAt": "2026-12-16T14:10:32.799Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1141",
+      "title": "User Activity for the Past 30 Days I",
+      "slug": "user-activity-for-the-past-30-days-i",
+      "problemName": "1141-user-activity-for-the-past-30-days-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/",
+      "folderPath": "leet/1141-user-activity-for-the-past-30-days-i/",
+      "readmePath": "leet/1141-user-activity-for-the-past-30-days-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1141-user-activity-for-the-past-30-days-i.sql",
+          "path": "leet/1141-user-activity-for-the-past-30-days-i/1141-user-activity-for-the-past-30-days-i.sql",
+          "sha": "8eedd89befc1adc42a378f1a217bcf161d0f6423",
+          "lastSyncedAt": "2026-12-25T16:34:14.975Z"
         }
       ]
     },
