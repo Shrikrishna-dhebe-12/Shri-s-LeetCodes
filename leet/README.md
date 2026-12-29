@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 82 | 30 | 27 | 25 |
+| 83 | 30 | 28 | 25 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 3 |
 | 2026-12-24 | 2 |
 | 2026-12-25 | 5 |
-| 2026-12-29 | 3 |
+| 2026-12-29 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 25 | 30% |
-| Array | 22 | 27% |
+| Array | 23 | 28% |
 | Dynamic Programming | 11 | 13% |
 | Hash Table | 11 | 13% |
 | String | 11 | 13% |
 | Math | 10 | 12% |
+| Stack | 6 | 7% |
 | Divide and Conquer | 5 | 6% |
 | Linked List | 5 | 6% |
-| Stack | 5 | 6% |
 | Backtracking | 4 | 5% |
 
 ## Topics
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 22 |
+| [Array](Topics/array/) | 23 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -77,13 +77,13 @@ Contains topicwise list of solved problems.
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 3 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
-| [Stack](Topics/stack/) | 6 |
+| [Stack](Topics/stack/) | 7 |
 | [String](Topics/string/) | 12 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
