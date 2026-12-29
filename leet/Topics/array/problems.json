@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T13:36:55.400Z",
+  "updatedAt": "2026-12-29T13:38:22.812Z",
   "problems": [
     {
       "frontendId": "1",
@@ -364,6 +364,26 @@
           "path": "leet/1470-shuffle-the-array/1470-shuffle-the-array.py",
           "sha": "769941ab10f0b4fe27ec0dc2f99c14777ced32a3",
           "lastSyncedAt": "2026-12-16T14:32:37.192Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1475",
+      "title": "Final Prices With a Special Discount in a Shop",
+      "slug": "final-prices-with-a-special-discount-in-a-shop",
+      "problemName": "1475-final-prices-with-a-special-discount-in-a-shop",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/",
+      "folderPath": "leet/1475-final-prices-with-a-special-discount-in-a-shop/",
+      "readmePath": "leet/1475-final-prices-with-a-special-discount-in-a-shop/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1475-final-prices-with-a-special-discount-in-a-shop.py",
+          "path": "leet/1475-final-prices-with-a-special-discount-in-a-shop/1475-final-prices-with-a-special-discount-in-a-shop.py",
+          "sha": "8ca0addf720137751b27e010ddf45ac2fb282542",
+          "lastSyncedAt": "2026-12-29T13:38:22.812Z"
         }
       ]
     },
