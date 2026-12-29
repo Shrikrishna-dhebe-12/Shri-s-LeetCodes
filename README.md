@@ -199,6 +199,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1470-shuffle-the-array/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -280,8 +281,13 @@ My current focus is to build a strong foundation before moving towards more comp
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 <!---LeetCode Topics End-->
