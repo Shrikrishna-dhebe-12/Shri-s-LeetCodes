@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T13:38:22.812Z",
+  "updatedAt": "2026-12-29T13:39:27.954Z",
   "problems": [
     {
       "frontendId": "1",
@@ -304,6 +304,26 @@
           "path": "leet/0645-set-mismatch/0645-set-mismatch.py",
           "sha": "0298bbf32357a5d6857b99bcbcc51f2460166ba0",
           "lastSyncedAt": "2026-12-24T16:51:31.074Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "leet/0739-daily-temperatures/",
+      "readmePath": "leet/0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0739-daily-temperatures.py",
+          "path": "leet/0739-daily-temperatures/0739-daily-temperatures.py",
+          "sha": "bb636c5c6e8382922a69e7b9ca85e77326bc29d1",
+          "lastSyncedAt": "2026-12-29T13:39:27.954Z"
         }
       ]
     },
