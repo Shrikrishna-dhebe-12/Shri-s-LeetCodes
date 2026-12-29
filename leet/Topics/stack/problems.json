@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-29T13:36:55.400Z",
+  "updatedAt": "2026-12-29T13:38:22.812Z",
   "problems": [
     {
       "frontendId": "32",
@@ -104,6 +104,26 @@
           "path": "leet/1441-build-an-array-with-stack-operations/1441-build-an-array-with-stack-operations.py",
           "sha": "edf3b5e6da73c0e3fe52ab87d5756870739a72e2",
           "lastSyncedAt": "2026-12-29T13:34:47.919Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1475",
+      "title": "Final Prices With a Special Discount in a Shop",
+      "slug": "final-prices-with-a-special-discount-in-a-shop",
+      "problemName": "1475-final-prices-with-a-special-discount-in-a-shop",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/",
+      "folderPath": "leet/1475-final-prices-with-a-special-discount-in-a-shop/",
+      "readmePath": "leet/1475-final-prices-with-a-special-discount-in-a-shop/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1475-final-prices-with-a-special-discount-in-a-shop.py",
+          "path": "leet/1475-final-prices-with-a-special-discount-in-a-shop/1475-final-prices-with-a-special-discount-in-a-shop.py",
+          "sha": "8ca0addf720137751b27e010ddf45ac2fb282542",
+          "lastSyncedAt": "2026-12-29T13:38:22.812Z"
         }
       ]
     }
