@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-29T13:34:47.919Z",
+  "updatedAt": "2026-12-29T13:36:55.400Z",
   "problems": [
     {
       "frontendId": "32",
@@ -44,6 +44,26 @@
           "path": "leet/0042-trapping-rain-water/0042-trapping-rain-water.py",
           "sha": "a82a86d97607c637564cded049688686837bc011",
           "lastSyncedAt": "2026-12-16T14:09:58.168Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "636",
+      "title": "Exclusive Time of Functions",
+      "slug": "exclusive-time-of-functions",
+      "problemName": "0636-exclusive-time-of-functions",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/exclusive-time-of-functions/",
+      "folderPath": "leet/0636-exclusive-time-of-functions/",
+      "readmePath": "leet/0636-exclusive-time-of-functions/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0636-exclusive-time-of-functions.py",
+          "path": "leet/0636-exclusive-time-of-functions/0636-exclusive-time-of-functions.py",
+          "sha": "c916ea4eb5c835bbae9af4f86de58232fb435068",
+          "lastSyncedAt": "2026-12-29T13:36:55.400Z"
         }
       ]
     },
