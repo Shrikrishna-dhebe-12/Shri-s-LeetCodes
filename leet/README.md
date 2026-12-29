@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 80 | 29 | 26 | 25 |
+| 81 | 29 | 27 | 25 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 3 |
 | 2026-12-24 | 2 |
 | 2026-12-25 | 5 |
-| 2026-12-29 | 1 |
+| 2026-12-29 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 25 | 31% |
-| Array | 20 | 25% |
+| Array | 21 | 26% |
 | Dynamic Programming | 11 | 14% |
 | Hash Table | 11 | 14% |
 | String | 11 | 14% |
-| Math | 10 | 13% |
+| Math | 10 | 12% |
 | Divide and Conquer | 5 | 6% |
 | Linked List | 5 | 6% |
 | Backtracking | 4 | 5% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 20 |
+| [Array](Topics/array/) | 21 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -83,7 +83,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
-| [Stack](Topics/stack/) | 4 |
+| [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 12 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
