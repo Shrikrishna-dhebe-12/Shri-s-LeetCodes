@@ -201,6 +201,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1470-shuffle-the-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -288,6 +289,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [2073-time-needed-to-buy-tickets](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -297,4 +299,8 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
