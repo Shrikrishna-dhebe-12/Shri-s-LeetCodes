@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T13:39:27.954Z",
+  "updatedAt": "2026-12-30T13:47:54.541Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "leet/1929-concatenation-of-array/1929-concatenation-of-array.py",
           "sha": "18efd1d9e911e6b9d207f636b3c508e83a0c1185",
           "lastSyncedAt": "2026-12-16T14:29:24.598Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "leet/2073-time-needed-to-buy-tickets/",
+      "readmePath": "leet/2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2073-time-needed-to-buy-tickets.py",
+          "path": "leet/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.py",
+          "sha": "89adf02e0d4481af0cbfeff0f4c45ab72f599d3f",
+          "lastSyncedAt": "2026-12-30T13:47:54.541Z"
         }
       ]
     },
