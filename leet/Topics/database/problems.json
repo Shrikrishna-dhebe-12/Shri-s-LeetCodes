@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-25T16:34:14.975Z",
+  "updatedAt": "2026-12-30T13:49:57.875Z",
   "problems": [
     {
       "frontendId": "175",
@@ -444,6 +444,26 @@
           "path": "leet/1193-monthly-transactions-i/1193-monthly-transactions-i.sql",
           "sha": "ac6a4d7de575a9e3dfbec40865047b24b9e975e5",
           "lastSyncedAt": "2026-12-25T16:33:12.469Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1280",
+      "title": "Students and Examinations",
+      "slug": "students-and-examinations",
+      "problemName": "1280-students-and-examinations",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/students-and-examinations/",
+      "folderPath": "leet/1280-students-and-examinations/",
+      "readmePath": "leet/1280-students-and-examinations/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1280-students-and-examinations.sql",
+          "path": "leet/1280-students-and-examinations/1280-students-and-examinations.sql",
+          "sha": "8fddedad0144db57222c94721e78c6d3bd74b2e8",
+          "lastSyncedAt": "2026-12-30T13:49:57.875Z"
         }
       ]
     },
