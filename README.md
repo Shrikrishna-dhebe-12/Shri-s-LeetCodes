@@ -251,6 +251,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
@@ -283,6 +284,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Simulation
@@ -302,5 +304,6 @@ My current focus is to build a strong foundation before moving towards more comp
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
