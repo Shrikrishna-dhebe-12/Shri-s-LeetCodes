@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 83 | 30 | 28 | 25 |
+| 85 | 32 | 28 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 34 |
+| 2 days | 3 days | 35 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 2 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 3 |
 | 2026-12-09 | 2 |
@@ -29,13 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 2 |
 | 2026-12-25 | 5 |
 | 2026-12-29 | 4 |
+| 2026-12-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 25 | 30% |
-| Array | 23 | 28% |
+| Database | 26 | 31% |
+| Array | 24 | 28% |
 | Dynamic Programming | 11 | 13% |
 | Hash Table | 11 | 13% |
 | String | 11 | 13% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 23 |
+| [Array](Topics/array/) | 24 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Complete Knapsack](Topics/complete-knapsack/) | 1 |
 | [Concurrency](Topics/concurrency/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Database](Topics/database/) | 27 |
+| [Database](Topics/database/) | 28 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
@@ -79,8 +79,9 @@ Contains topicwise list of solved problems.
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
-| [Simulation](Topics/simulation/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 7 |
