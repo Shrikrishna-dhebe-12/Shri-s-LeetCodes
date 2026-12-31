@@ -1,0 +1,82 @@
+name: LeetCode CI
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Check Python, SQL, and JavaScript
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python solutions
+        shell: bash
+        run: |
+          mapfile -t python_files < <(find . -type f -name '*.py' -not -path './.git/*' -print)
+          if ((${#python_files[@]} == 0)); then
+            echo "No Python files found."
+          else
+            python -m compileall -q "${python_files[@]}"
+            mapfile -t test_files < <(find . -type f \( -name 'test_*.py' -o -name '*_test.py' \) -not -path './.git/*' -print)
+            if ((${#test_files[@]} > 0)); then
+              python -m pip install pytest
+              python -m pytest -q
+            else
+              echo "::notice::No pytest tests found; Python syntax checks passed. Add pytest tests to run them here."
+            fi
+          fi
+
+      - name: Parse MySQL solutions
+        shell: bash
+        run: |
+          mapfile -t sql_files < <(find . -type f -name '*.sql' -not -path './.git/*' -print)
+          if ((${#sql_files[@]} == 0)); then
+            echo "No SQL files found."
+          else
+            python -m pip install sqlfluff
+            for file in "${sql_files[@]}"; do
+              echo "Parsing $file"
+              sqlfluff parse --dialect mysql "$file" > /dev/null
+            done
+          fi
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check JavaScript solutions
+        shell: bash
+        run: |
+          mapfile -t js_files < <(find . -type f -name '*.js' -not -path './.git/*' -print)
+          if ((${#js_files[@]} == 0)); then
+            echo "No JavaScript files found."
+          else
+            for file in "${js_files[@]}"; do
+              node --check "$file"
+            done
+            mapfile -t js_test_files < <(find . -type f \( -name '*.test.js' -o -name '*.spec.js' \) -not -path './.git/*' -print)
+            if ((${#js_test_files[@]} > 0)); then
+              node --test
+            else
+              echo "::notice::No JavaScript tests found; syntax checks passed. Add *.test.js or *.spec.js files to run node tests."
+            fi
+          fi
