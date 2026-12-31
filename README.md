@@ -167,6 +167,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
+| [0060-permutation-sequence](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0060-permutation-sequence/) | Hard |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -215,6 +216,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0007-reverse-integer/) | Medium |
+| [0060-permutation-sequence](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0060-permutation-sequence/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0189-rotate-array/) | Medium |
 ## Two Pointers
