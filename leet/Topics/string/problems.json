@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T07:35:25.988Z",
+  "updatedAt": "2027-01-01T07:37:14.637Z",
   "problems": [
     {
       "frontendId": "3",
@@ -224,6 +224,26 @@
           "path": "leet/0087-scramble-string/0087-scramble-string.py",
           "sha": "9f5b71a6febf9ab141d0a6873017f8d2a6b2a498",
           "lastSyncedAt": "2027-01-01T07:35:25.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "126",
+      "title": "Word Ladder II",
+      "slug": "word-ladder-ii",
+      "problemName": "0126-word-ladder-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/word-ladder-ii/",
+      "folderPath": "leet/0126-word-ladder-ii/",
+      "readmePath": "leet/0126-word-ladder-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0126-word-ladder-ii.py",
+          "path": "leet/0126-word-ladder-ii/0126-word-ladder-ii.py",
+          "sha": "244eaddf4b5cd97e40cae96b99469a5f29d697c2",
+          "lastSyncedAt": "2027-01-01T07:37:14.637Z"
         }
       ]
     },
