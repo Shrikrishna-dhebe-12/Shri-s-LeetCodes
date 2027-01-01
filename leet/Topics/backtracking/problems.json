@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T14:23:16.433Z",
+  "updatedAt": "2027-01-01T07:37:14.637Z",
   "problems": [
     {
       "frontendId": "51",
@@ -44,6 +44,26 @@
           "path": "leet/0052-n-queens-ii/0052-n-queens-ii.py",
           "sha": "29a839027d5d358f5b2f5469b2cd11028a26e175",
           "lastSyncedAt": "2026-12-16T14:23:16.433Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "126",
+      "title": "Word Ladder II",
+      "slug": "word-ladder-ii",
+      "problemName": "0126-word-ladder-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/word-ladder-ii/",
+      "folderPath": "leet/0126-word-ladder-ii/",
+      "readmePath": "leet/0126-word-ladder-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0126-word-ladder-ii.py",
+          "path": "leet/0126-word-ladder-ii/0126-word-ladder-ii.py",
+          "sha": "244eaddf4b5cd97e40cae96b99469a5f29d697c2",
+          "lastSyncedAt": "2027-01-01T07:37:14.637Z"
         }
       ]
     },
