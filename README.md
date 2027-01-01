@@ -156,12 +156,14 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0065-valid-number](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0065-valid-number/) | Hard |
 | [0068-text-justification](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0068-text-justification/) | Hard |
 | [0076-minimum-window-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0076-minimum-window-substring/) | Hard |
+| [0087-scramble-string](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0087-scramble-string/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0085-maximal-rectangle/) | Hard |
+| [0087-scramble-string](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0087-scramble-string/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
