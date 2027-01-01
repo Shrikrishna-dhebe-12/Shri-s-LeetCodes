@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-01T07:33:48.892Z",
+  "updatedAt": "2027-01-01T07:37:14.637Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "leet/0076-minimum-window-substring/0076-minimum-window-substring.py",
           "sha": "77b56775b1048af9ac70aa9f69643973d2a3cb94",
           "lastSyncedAt": "2027-01-01T07:33:48.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "126",
+      "title": "Word Ladder II",
+      "slug": "word-ladder-ii",
+      "problemName": "0126-word-ladder-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/word-ladder-ii/",
+      "folderPath": "leet/0126-word-ladder-ii/",
+      "readmePath": "leet/0126-word-ladder-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0126-word-ladder-ii.py",
+          "path": "leet/0126-word-ladder-ii/0126-word-ladder-ii.py",
+          "sha": "244eaddf4b5cd97e40cae96b99469a5f29d697c2",
+          "lastSyncedAt": "2027-01-01T07:37:14.637Z"
         }
       ]
     },
