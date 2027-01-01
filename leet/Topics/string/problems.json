@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T07:33:48.892Z",
+  "updatedAt": "2027-01-01T07:35:25.988Z",
   "problems": [
     {
       "frontendId": "3",
@@ -204,6 +204,26 @@
           "path": "leet/0076-minimum-window-substring/0076-minimum-window-substring.py",
           "sha": "77b56775b1048af9ac70aa9f69643973d2a3cb94",
           "lastSyncedAt": "2027-01-01T07:33:48.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "87",
+      "title": "Scramble String",
+      "slug": "scramble-string",
+      "problemName": "0087-scramble-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/scramble-string/",
+      "folderPath": "leet/0087-scramble-string/",
+      "readmePath": "leet/0087-scramble-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0087-scramble-string.py",
+          "path": "leet/0087-scramble-string/0087-scramble-string.py",
+          "sha": "9f5b71a6febf9ab141d0a6873017f8d2a6b2a498",
+          "lastSyncedAt": "2027-01-01T07:35:25.988Z"
         }
       ]
     },
