@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-21T15:14:40.058Z",
+  "updatedAt": "2027-01-01T07:29:16.956Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "leet/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.py",
           "sha": "bfa67bfe578a284a17c4614608f3a5016d77302b",
           "lastSyncedAt": "2026-11-26T18:59:00.949Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "25",
+      "title": "Reverse Nodes in k-Group",
+      "slug": "reverse-nodes-in-k-group",
+      "problemName": "0025-reverse-nodes-in-k-group",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "folderPath": "leet/0025-reverse-nodes-in-k-group/",
+      "readmePath": "leet/0025-reverse-nodes-in-k-group/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0025-reverse-nodes-in-k-group.py",
+          "path": "leet/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.py",
+          "sha": "9f4481e1df1d303539a5d47f4073cc09471eb77d",
+          "lastSyncedAt": "2027-01-01T07:29:16.956Z"
         }
       ]
     },
