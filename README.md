@@ -159,6 +159,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0087-scramble-string](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0087-scramble-string/) | Hard |
 | [0115-distinct-subsequences](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0115-distinct-subsequences/) | Hard |
 | [0126-word-ladder-ii](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0126-word-ladder-ii/) | Hard |
+| [0127-word-ladder](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0127-word-ladder/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -246,6 +247,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0041-first-missing-positive](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0041-first-missing-positive/) | Hard |
 | [0076-minimum-window-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0076-minimum-window-substring/) | Hard |
 | [0126-word-ladder-ii](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0126-word-ladder-ii/) | Hard |
+| [0127-word-ladder](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0127-word-ladder/) | Hard |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
 | [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 | [0645-set-mismatch](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0645-set-mismatch/) | Easy |
@@ -342,8 +344,10 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0126-word-ladder-ii](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0126-word-ladder-ii/) | Hard |
+| [0127-word-ladder](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0127-word-ladder/) | Hard |
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0126-word-ladder-ii](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0126-word-ladder-ii/) | Hard |
+| [0127-word-ladder](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0127-word-ladder/) | Hard |
 <!---LeetCode Topics End-->
