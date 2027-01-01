@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T07:32:24.927Z",
+  "updatedAt": "2027-01-01T07:33:48.892Z",
   "problems": [
     {
       "frontendId": "3",
@@ -184,6 +184,26 @@
           "path": "leet/0065-valid-number/0065-valid-number.py",
           "sha": "ed4285814929e7eff15108565106887dcf70b85b",
           "lastSyncedAt": "2027-01-01T07:32:24.927Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "problemName": "0076-minimum-window-substring",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+      "folderPath": "leet/0076-minimum-window-substring/",
+      "readmePath": "leet/0076-minimum-window-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0076-minimum-window-substring.py",
+          "path": "leet/0076-minimum-window-substring/0076-minimum-window-substring.py",
+          "sha": "77b56775b1048af9ac70aa9f69643973d2a3cb94",
+          "lastSyncedAt": "2027-01-01T07:33:48.892Z"
         }
       ]
     },
