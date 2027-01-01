@@ -157,6 +157,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0068-text-justification](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0068-text-justification/) | Hard |
 | [0076-minimum-window-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0076-minimum-window-substring/) | Hard |
 | [0087-scramble-string](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0087-scramble-string/) | Hard |
+| [0115-distinct-subsequences](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0115-distinct-subsequences/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +165,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0085-maximal-rectangle/) | Hard |
 | [0087-scramble-string](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0087-scramble-string/) | Hard |
+| [0115-distinct-subsequences](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0115-distinct-subsequences/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
