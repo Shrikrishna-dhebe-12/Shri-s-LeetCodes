@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-22T17:41:42.010Z",
+  "updatedAt": "2027-01-01T07:34:39.307Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "leet/0070-climbing-stairs/0070-climbing-stairs.py",
           "sha": "38e64b5c34e135a5a054a6e5dd699afd52d037bf",
           "lastSyncedAt": "2026-11-26T18:58:35.544Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "85",
+      "title": "Maximal Rectangle",
+      "slug": "maximal-rectangle",
+      "problemName": "0085-maximal-rectangle",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+      "folderPath": "leet/0085-maximal-rectangle/",
+      "readmePath": "leet/0085-maximal-rectangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0085-maximal-rectangle.py",
+          "path": "leet/0085-maximal-rectangle/0085-maximal-rectangle.py",
+          "sha": "238ece06be2a1df75f1190481e5ec181c8032234",
+          "lastSyncedAt": "2027-01-01T07:34:39.307Z"
         }
       ]
     },
