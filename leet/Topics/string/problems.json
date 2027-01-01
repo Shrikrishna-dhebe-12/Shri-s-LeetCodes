@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T17:41:42.010Z",
+  "updatedAt": "2027-01-01T07:32:24.927Z",
   "problems": [
     {
       "frontendId": "3",
@@ -164,6 +164,26 @@
           "path": "leet/0044-wildcard-matching/0044-wildcard-matching.py",
           "sha": "4835af92d981272dec935aabe0fc08dbeba5c9d1",
           "lastSyncedAt": "2026-12-16T14:10:10.979Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "65",
+      "title": "Valid Number",
+      "slug": "valid-number",
+      "problemName": "0065-valid-number",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-number/",
+      "folderPath": "leet/0065-valid-number/",
+      "readmePath": "leet/0065-valid-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0065-valid-number.py",
+          "path": "leet/0065-valid-number/0065-valid-number.py",
+          "sha": "ed4285814929e7eff15108565106887dcf70b85b",
+          "lastSyncedAt": "2027-01-01T07:32:24.927Z"
         }
       ]
     },
