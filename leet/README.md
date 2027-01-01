@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 86 | 32 | 28 | 26 |
+| 87 | 32 | 28 | 27 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 5 |
 | 2026-12-29 | 4 |
 | 2026-12-30 | 2 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
@@ -36,10 +36,10 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Database | 26 | 30% |
 | Array | 24 | 28% |
+| String | 12 | 14% |
 | Dynamic Programming | 11 | 13% |
 | Hash Table | 11 | 13% |
-| String | 11 | 13% |
-| Math | 10 | 12% |
+| Math | 10 | 11% |
 | Linked List | 6 | 7% |
 | Stack | 6 | 7% |
 | Divide and Conquer | 5 | 6% |
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 12 |
+| [String](Topics/string/) | 13 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
