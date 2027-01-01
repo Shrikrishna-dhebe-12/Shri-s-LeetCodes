@@ -154,6 +154,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0014-longest-common-prefix](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0014-longest-common-prefix/) | Easy |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
 | [0065-valid-number](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0065-valid-number/) | Hard |
+| [0068-text-justification](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0068-text-justification/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -199,6 +200,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0014-longest-common-prefix](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0014-longest-common-prefix/) | Easy |
 | [0041-first-missing-positive](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0041-first-missing-positive/) | Hard |
 | [0051-n-queens](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0051-n-queens/) | Hard |
+| [0068-text-justification](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0068-text-justification/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
@@ -299,6 +301,7 @@ My current focus is to build a strong foundation before moving towards more comp
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0068-text-justification](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0068-text-justification/) | Hard |
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Monotonic Stack
