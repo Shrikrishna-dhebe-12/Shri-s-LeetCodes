@@ -161,6 +161,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0085-maximal-rectangle/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
@@ -203,6 +204,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | [0051-n-queens](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0051-n-queens/) | Hard |
 | [0068-text-justification](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0068-text-justification/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0085-maximal-rectangle/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0189-rotate-array](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0189-rotate-array/) | Medium |
@@ -297,6 +299,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0085-maximal-rectangle/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
@@ -311,6 +314,7 @@ My current focus is to build a strong foundation before moving towards more comp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0085-maximal-rectangle/) | Hard |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
@@ -321,4 +325,8 @@ My current focus is to build a strong foundation before moving towards more comp
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0085-maximal-rectangle/) | Hard |
 <!---LeetCode Topics End-->
