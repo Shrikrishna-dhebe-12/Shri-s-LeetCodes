@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 87 | 32 | 28 | 27 |
+| 88 | 32 | 28 | 28 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 5 |
 | 2026-12-29 | 4 |
 | 2026-12-30 | 2 |
-| 2027-01-01 | 2 |
+| 2027-01-01 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 26 | 30% |
-| Array | 24 | 28% |
-| String | 12 | 14% |
+| Array | 24 | 27% |
+| String | 13 | 15% |
+| Hash Table | 12 | 14% |
 | Dynamic Programming | 11 | 13% |
-| Hash Table | 11 | 13% |
 | Math | 10 | 11% |
 | Linked List | 6 | 7% |
 | Stack | 6 | 7% |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 12 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 11 |
+| [Hash Table](Topics/hash-table/) | 12 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
@@ -82,10 +82,10 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sliding Window](Topics/sliding-window/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 13 |
+| [String](Topics/string/) | 14 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
