@@ -166,6 +166,7 @@ My current focus is to build a strong foundation before moving towards more comp
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0044-wildcard-matching](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0044-wildcard-matching/) | Hard |
 | [0060-permutation-sequence](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0060-permutation-sequence/) | Hard |
 ## Database
@@ -251,6 +252,7 @@ My current focus is to build a strong foundation before moving towards more comp
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0146-lru-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0146-lru-cache/) | Medium |
 | [0460-lfu-cache](https://github.com/Shrikrishna-dhebe-12/Shri-s-LeetCodes/tree/main/0460-lfu-cache/) | Hard |
 ## Design
