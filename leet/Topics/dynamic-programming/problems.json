@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2027-01-01T07:35:25.988Z",
+  "updatedAt": "2027-01-01T07:36:30.249Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "leet/0087-scramble-string/0087-scramble-string.py",
           "sha": "9f5b71a6febf9ab141d0a6873017f8d2a6b2a498",
           "lastSyncedAt": "2027-01-01T07:35:25.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "123",
+      "title": "Best Time to Buy and Sell Stock III",
+      "slug": "best-time-to-buy-and-sell-stock-iii",
+      "problemName": "0123-best-time-to-buy-and-sell-stock-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
+      "folderPath": "leet/0123-best-time-to-buy-and-sell-stock-iii/",
+      "readmePath": "leet/0123-best-time-to-buy-and-sell-stock-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0123-best-time-to-buy-and-sell-stock-iii.py",
+          "path": "leet/0123-best-time-to-buy-and-sell-stock-iii/0123-best-time-to-buy-and-sell-stock-iii.py",
+          "sha": "32b7ae13a958c496bc3c2f50b2d9700326b397db",
+          "lastSyncedAt": "2027-01-01T07:36:30.249Z"
         }
       ]
     },
