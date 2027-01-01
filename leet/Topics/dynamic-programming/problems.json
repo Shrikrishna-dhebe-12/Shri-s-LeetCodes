@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2027-01-01T07:34:39.307Z",
+  "updatedAt": "2027-01-01T07:35:25.988Z",
   "problems": [
     {
       "frontendId": "5",
@@ -184,6 +184,26 @@
           "path": "leet/0085-maximal-rectangle/0085-maximal-rectangle.py",
           "sha": "238ece06be2a1df75f1190481e5ec181c8032234",
           "lastSyncedAt": "2027-01-01T07:34:39.307Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "87",
+      "title": "Scramble String",
+      "slug": "scramble-string",
+      "problemName": "0087-scramble-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/scramble-string/",
+      "folderPath": "leet/0087-scramble-string/",
+      "readmePath": "leet/0087-scramble-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0087-scramble-string.py",
+          "path": "leet/0087-scramble-string/0087-scramble-string.py",
+          "sha": "9f5b71a6febf9ab141d0a6873017f8d2a6b2a498",
+          "lastSyncedAt": "2027-01-01T07:35:25.988Z"
         }
       ]
     },
